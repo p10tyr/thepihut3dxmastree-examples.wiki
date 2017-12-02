@@ -3,7 +3,7 @@
 _GPIO references the Rasbperry Pi GPIO and not the PIN number_
 
 ````
-GPIO 2 - Christmas Tree Star
+GPIO 2 - TOP LED (Star)
 GPIO 3 - NC
 GPIO 4 -  1 on PCB
 GPIO 5 -  7 on pCB
@@ -16,10 +16,19 @@ GPIO11 - 21 on PCB
 GPIO12 - 15 on pCB
 GPIO13 -  3 on PCB
 GPIO14 - 19 on PCB
-GPIO15 -
-GPIO16 -
-GPIO17 -
-
+GPIO15 -  2 on PCB
+GPIO16 - 9 on PCB
+GPIO17 - 10 on PCB
+GPIO18 - 20 on PCB
+GPIO19 - 18 on PCB
+GPIO20 - 17 on PCB
+GPIO21 -  4 on PCB 
+GPIO22 - 24 on PCB 
+GPIO23 - 23 on PCB 
+GPIO24 - 13 on PCB 
+GPIO25 -  5 on PCB 
+GPIO26 - 12 on PCB 
+GPIO27 - 11 on PCB 
 ````
 
 ## References 
