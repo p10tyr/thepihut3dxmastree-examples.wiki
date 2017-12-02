@@ -1,4 +1,11 @@
-##References 
+## Pin configuration
+
+_GPIO references the Rasbperry Pi GPIO and not the PIN number_
+
+GPIO -
+GPIO -
+
+## References 
 
 Where can I get more information about gpizero LEDBoard?
 
