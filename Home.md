@@ -3,7 +3,7 @@
 _GPIO references the Rasbperry Pi GPIO and not the PIN number_
 
 ````
-GPIO 2 - TOP LED (Star)
+GPIO 2 - Star
 GPIO 3 - NC
 GPIO 4 -  1 on PCB
 GPIO 5 -  7 on pCB
@@ -17,7 +17,7 @@ GPIO12 - 15 on pCB
 GPIO13 -  3 on PCB
 GPIO14 - 19 on PCB
 GPIO15 -  2 on PCB
-GPIO16 - 9 on PCB
+GPIO16 -  9 on PCB
 GPIO17 - 10 on PCB
 GPIO18 - 20 on PCB
 GPIO19 - 18 on PCB
