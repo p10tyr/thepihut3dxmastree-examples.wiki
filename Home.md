@@ -2,8 +2,18 @@
 
 _GPIO references the Rasbperry Pi GPIO and not the PIN number_
 
-GPIO -
-GPIO -
+GPIO2 - Christmas Tree Star
+GPIO3 - NC
+GPIO4 -  1 on PCB
+GPIO5 -  7 on pCB
+GPIO6 - 16 on PCB
+GPIO7 -
+GPIO8 -
+GPIO8 -
+GPIO8 -
+GPIO8 -
+GPIO8 -
+
 
 ## References 
 
