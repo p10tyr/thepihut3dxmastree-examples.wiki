@@ -1,4 +1,4 @@
-# References 
+##References 
 
 Where can I get more information about gpizero LEDBoard?
 
@@ -6,6 +6,6 @@ Where can I get more information about gpizero LEDBoard?
 - http://gpiozero.readthedocs.io/en/stable/api_boards.html#gpiozero.LEDBoard
 
 
-# Other projects
+## Other projects
 
-[pihut-xmas-asyncio](https://github.com/davesteele/pihut-xmas-asyncio)
+- [pihut-xmas-asyncio](https://github.com/davesteele/pihut-xmas-asyncio)
