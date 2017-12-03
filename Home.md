@@ -1,3 +1,8 @@
+## More Examples
+
+- [pihut-xmas-asyncio](https://github.com/davesteele/pihut-xmas-asyncio)
+- [ control the Christmas Tree from Sonic Pi 3.0.1](https://gist.github.com/rbnpi/5f5e9356e627d1cbc52086efbb56456c)
+
 ## Pin configuration
 
 _GPIO references the Rasbperry Pi GPIO and not the PIN number_
@@ -41,6 +46,3 @@ Where can I get more information about gpizero LEDBoard?
 Blog post
 - http://pkula.blogspot.co.uk/2017/12/3d-xmas-tree-for-raspberry-pi-sample.html
 
-## Other projects
-
-- [pihut-xmas-asyncio](https://github.com/davesteele/pihut-xmas-asyncio)
