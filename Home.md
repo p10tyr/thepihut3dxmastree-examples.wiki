@@ -38,6 +38,8 @@ Where can I get more information about gpizero LEDBoard?
 - http://gpiozero.readthedocs.io/en/stable/recipes.html?highlight=ledboard#ledboard
 - http://gpiozero.readthedocs.io/en/stable/api_boards.html#gpiozero.LEDBoard
 
+Blog post
+- http://pkula.blogspot.co.uk/2017/12/3d-xmas-tree-for-raspberry-pi-sample.html
 
 ## Other projects
 
